@@ -19,9 +19,9 @@ We use two publicly available EEG datasets, design two distinct preprocessing pi
 ┣ 📓 Seizure_Prediction_Assignment.ipynb
 ┃   ┗ Main code (run this in Google Colab)
 ┣ 📄 Seizure_Prediction_Report.pdf
-┃   ┗ Research report (paste screenshots inside)
+┃   ┗ Research report 
 ┣ 📊 Seizure_Prediction_Presentation.pptx
-┃   ┗ Presentation slides (25 slides)
+┃   ┗ Presentation slidss (25 slides)
 ┣ 📂 datasets/
 ┃   ┣ 📄 Epileptic Seizure Recognition.csv
 ┃   ┃   ┗ Dataset 1 (download separately)
